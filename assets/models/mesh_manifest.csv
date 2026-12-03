@@ -1,0 +1,17 @@
+name,path,size_kb,source,extension
+CornellBox-Original,assets/models/mcguire/CornellBox-Original.obj,2.8,mcguire,.obj
+Krzeslo_0_LR,assets/models/sketchfab/Krzeslo_0_LR.obj,9375.0,sketchfab,.obj
+armadillo,assets/models/stanford/armadillo.obj,4526.2,stanford,.obj
+cheburashka,assets/models/stanford/cheburashka.obj,412.9,stanford,.obj
+cow,assets/models/stanford/cow.obj,176.0,stanford,.obj
+fandisk,assets/models/stanford/fandisk.obj,370.7,stanford,.obj
+happy,assets/models/stanford/happy.obj,4539.8,stanford,.obj
+homer,assets/models/stanford/homer.obj,361.1,stanford,.obj
+horse,assets/models/stanford/horse.obj,4705.4,stanford,.obj
+igea,assets/models/stanford/igea.obj,9368.4,stanford,.obj
+max-planck,assets/models/stanford/max-planck.obj,4466.1,stanford,.obj
+spot,assets/models/stanford/spot.obj,322.9,stanford,.obj
+stanford-bunny,assets/models/stanford/stanford-bunny.obj,2352.0,stanford,.obj
+suzanne,assets/models/stanford/suzanne.obj,48.0,stanford,.obj
+teapot,assets/models/stanford/teapot.obj,205.7,stanford,.obj
+woody,assets/models/stanford/woody.obj,39.1,stanford,.obj
